@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 37</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 37: A Entrevista de Emprego 🇮🇹<br>(Il Colloquio di Lavoro)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Buongiorno!</em> Bem-vindo(a) à aula 37. Entrar no mercado de trabalho italiano exige não apenas competência profissional, mas também um domínio da comunicação formal. Na aula de hoje, vamos nos preparar para um dos momentos mais importantes dessa jornada: a <strong>entrevista de emprego</strong> (<em>il colloquio di lavoro</em>). O foco será na <strong>linguagem formal</strong> e no <strong>vocabulário profissional</strong>. Você aprenderá a usar o pronome de cortesia "Lei", a escolher os verbos e as expressões mais adequadas, e a responder às perguntas mais comuns de forma profissional e confiante. Esta aula é um passo fundamental para apresentar-se da melhor forma e alcançar seus objetivos de carreira na Itália. <em>Allora, cominciamo a prepararci per il successo!</em> (Então, vamos começar a nos preparar para o sucesso!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: O Mundo do Trabalho</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il colloquio</strong> <button class="audio-button" onclick="playAudio('Il colloquio')">🔊</button></td>
+    <td>A entrevista<br><span class="ipa">/il kolˈlɔ.kwjo/</span><br><span class="pronuncia-guia">(Il col-LÓ-quio)</span></td>
+    <td><strong>La competenza / L'abilità</strong> <button class="audio-button" onclick="playAudio('La competenza')">🔊</button></td>
+    <td>A competência / A habilidade<br><span class="ipa">/la kom.peˈtɛn.tsa/</span><br><span class="pronuncia-guia">(La com-pe-TÊN-tsa)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il curriculum (vitae)</strong> <button class="audio-button" onclick="playAudio('Il curriculum')">🔊</button></td>
+    <td>O currículo<br><span class="ipa">/il kurˈri.ku.lum/</span><br><span class="pronuncia-guia">(Il cur-RÍ-cu-lum)</span></td>
+    <td><strong>Il punto di forza</strong> <button class="audio-button" onclick="playAudio('Il punto di forza')">🔊</button></td>
+    <td>O ponto forte<br><span class="ipa">/il ˈpun.to di ˈfɔr.tsa/</span><br><span class="pronuncia-guia">(Il PÚN-to di FÓR-tsa)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'azienda / La ditta</strong> <button class="audio-button" onclick="playAudio('L\'azienda')">🔊</button></td>
+    <td>A empresa<br><span class="ipa">/ladˈdzjɛn.da/, /la ˈdit.ta/</span><br><span class="pronuncia-guia">(La-DZIÊN-da / La DÍT-ta)</span></td>
+    <td><strong>Il punto debole</strong> <button class="audio-button" onclick="playAudio('Il punto debole')">🔊</button></td>
+    <td>O ponto fraco<br><span class="ipa">/il ˈpun.to ˈde.bo.le/</span><br><span class="pronuncia-guia">(Il PÚN-to DÉ-bo-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il datore di lavoro</strong> <button class="audio-button" onclick="playAudio('Il datore di lavoro')">🔊</button></td>
+    <td>O empregador<br><span class="ipa">/il daˈto.re di laˈvo.ro/</span><br><span class="pronuncia-guia">(Il da-TÔ-re di la-VÔ-ro)</span></td>
+    <td><strong>L'obiettivo</strong> <button class="audio-button" onclick="playAudio('L\'obiettivo')">🔊</button></td>
+    <td>O objetivo<br><span class="ipa">/lo.bjetˈti.vo/</span><br><span class="pronuncia-guia">(Lo-biet-TÍ-vo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il candidato/a</strong> <button class="audio-button" onclick="playAudio('Il candidato')">🔊</button></td>
+    <td>O/A candidato/a<br><span class="ipa">/il kan.diˈda.to/</span><br><span class="pronuncia-guia">(Il can-di-DÁ-to/a)</span></td>
+    <td><strong>La motivazione</strong> <button class="audio-button" onclick="playAudio('La motivazione')">🔊</button></td>
+    <td>A motivação<br><span class="ipa">/la mo.ti.vatˈtsjo.ne/</span><br><span class="pronuncia-guia">(La mo-ti-va-TSIÔ-ne)</span></td>
+  </tr>
+   <tr>
+    <td><strong>L'esperienza (lavorativa)</strong> <button class="audio-button" onclick="playAudio('L\'esperienza lavorativa')">🔊</button></td>
+    <td>A experiência (de trabalho)<br><span class="ipa">/le.speˈrjɛn.tsa/</span><br><span class="pronuncia-guia">(Les-pe-RIÊN-tsa)</span></td>
+    <td><strong>Affidabile</strong> <button class="audio-button" onclick="playAudio('Affidabile')">🔊</button></td>
+    <td>Confiável<br><span class="ipa">/af.fiˈda.bi.le/</span><br><span class="pronuncia-guia">(Af-fi-DÁ-bi-le)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La posizione (aperta)</strong> <button class="audio-button" onclick="playAudio('La posizione aperta')">🔊</button></td>
+    <td>A vaga (em aberto)<br><span class="ipa">/la po.zitˈtsjo.ne/</span><br><span class="pronuncia-guia">(La po-zi-TSIÔ-ne)</span></td>
+    <td><strong>Flessibile</strong> <button class="audio-button" onclick="playAudio('Flessibile')">🔊</button></td>
+    <td>Flexível<br><span class="ipa">/flesˈsi.bi.le/</span><br><span class="pronuncia-guia">(Fles-SÍ-bi-le)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il requisito</strong> <button class="audio-button" onclick="playAudio('Il requisito')">🔊</button></td>
+    <td>O requisito<br><span class="ipa">/il re.kwiˈzi.to/</span><br><span class="pronuncia-guia">(Il re-qui-ZÍ-to)</span></td>
+    <td><strong>Disponibile</strong> <button class="audio-button" onclick="playAudio('Disponibile')">🔊</button></td>
+    <td>Disponível<br><span class="ipa">/di.spoˈni.bi.le/</span><br><span class="pronuncia-guia">(Dis-po-NÍ-bi-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Lo stipendio / Il salario</strong> <button class="audio-button" onclick="playAudio('Lo stipendio')">🔊</button></td>
+    <td>O salário<br><span class="ipa">/lo stiˈpɛn.djo/</span><br><span class="pronuncia-guia">(Lo sti-PÊN-dio)</span></td>
+    <td><strong>Assumere</strong> <button class="audio-button" onclick="playAudio('Assumere')">🔊</button></td>
+    <td>Contratar<br><span class="ipa">/asˈsu.me.re/</span><br><span class="pronuncia-guia">(As-SÚ-me-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il contratto di lavoro</strong> <button class="audio-button" onclick="playAudio('Il contratto di lavoro')">🔊</button></td>
+    <td>O contrato de trabalho<br><span class="ipa">/il konˈtrat.to di laˈvo.ro/</span><br><span class="pronuncia-guia">(Il con-TRÁT-to di la-VÔ-ro)</span></td>
+    <td><strong>Licenziare</strong> <button class="audio-button" onclick="playAudio('Licenziare')">🔊</button></td>
+    <td>Demitir<br><span class="ipa">/li.tʃenˈtsja.re/</span><br><span class="pronuncia-guia">(Li-tchen-TSIÁ-re)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial: La Lingua Formale</h2>
+<div class="nota-gramatical">
+  <h4>💡 L'Uso di "Lei" (A Forma di Cortesia)</h4>
+  <p>Como vimos na Aula 3, a diferença entre o tratamento informal (<strong>tu</strong>) e formal (<strong>Lei</strong>) é crucial. Em um contexto profissional, como uma entrevista de emprego, o uso do <strong>Lei</strong> é obrigatório.</p>
+  <p>Lembre-se das regras principais:</p>
+  <ul>
+      <li>Use a conjugação da <strong>3ª pessoa do singular</strong> para os verbos (a mesma de <em>lui/lei</em>).</li>
+      <li>Os pronomes e possessivos devem estar na 3ª pessoa: <strong>Le</strong> (pronome indireto), <strong>La</strong> (pronome direto), <strong>il Suo / la Sua</strong> (possessivos).</li>
+  </ul>
+  
+   <table>
+    <tr><th>Registro Informale (tu)</th><th>Registro Formale (Lei)</th></tr>
+    <tr><td>Come <strong>stai</strong>?</td><td>Come <strong>sta</strong>?</td></tr>
+    <tr><td>Qual è il <strong>tuo</strong> nome?</td><td>Qual è il <strong>Suo</strong> nome?</td></tr>
+    <tr><td><strong>Ti</strong> posso aiutare?</td><td><strong>La</strong> posso aiutare?</td></tr>
+    <tr><td><strong>Ti</strong> offro un caffè.</td><td><strong>Le</strong> offro un caffè.</td></tr>
+  </table>
+
+  <h4>💡 Verbi e Espressioni Formali</h4>
+  <p>Além do uso do "Lei", a linguagem formal prefere certas palavras e estruturas que soam mais educadas e profissionais. O <strong>Condizionale</strong> é seu melhor amigo aqui.</p>
+    <table>
+        <tr><th>Alternativa Informale</th><th>Alternativa Formale</th><th>Exemplo + Áudio</th></tr>
+        <tr><td>Voglio chiedere...</td><td><strong>Vorrei chiedere...</strong></td><td><strong>Vorrei</strong> chiederLe un'informazione. <button class="audio-button" onclick="playAudio('Vorrei chiederLe un\'informazione.')">🔊</button> (Gostaria de lhe pedir uma informação.)</td></tr>
+        <tr><td>Puoi dirmi...?</td><td><strong>Potrebbe dirmi...?</strong></td><td><strong>Potrebbe</strong> descrivere la posizione? <button class="audio-button" onclick="playAudio('Potrebbe descrivere la posizione?')">🔊</button> (O senhor poderia descrever a vaga?)</td></tr>
+        <tr><td>Mi piace...</td><td><strong>Mi piacerebbe...</strong></td><td><strong>Mi piacerebbe</strong> molto lavorare per la Vostra azienda. <button class="audio-button" onclick="playAudio('Mi piacerebbe molto lavorare per la Vostra azienda.')">🔊</button> (Eu gostaria muito de trabalhar para a Vossa empresa.)</td></tr>
+        <tr><td>Ho bisogno di...</td><td><strong>Avrei bisogno di...</strong></td><td><strong>Avrei bisogno di</strong> sapere l'orario di lavoro. <button class="audio-button" onclick="playAudio('Avrei bisogno di sapere l\'orario di lavoro.')">🔊</button> (Eu precisaria saber o horário de trabalho.)</td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Buongiorno, ho un appuntamento con il Dottor Bianchi. <button class="audio-button" onclick="playAudio('Buongiorno, ho un appuntamento con il Dottor Bianchi.')">🔊</button></td><td><span class="ipa">/bwɔnˈdʒor.no ɔ un ap.pun.taˈmen.to kon il dotˈtor ˈbjaŋ.ki/</span><br><span class="pronuncia-guia">(Buon-DJÓR-no, ó un ap-pun-ta-MÊN-to con il Dot-tór BIÁN-qui)</span></td><td>Bom dia, tenho uma hora marcada com o Dr. Bianchi.</td></tr>
+    <tr><td>2. Prego, si accomodi. Il dottore La riceverà tra poco. <button class="audio-button" onclick="playAudio('Prego, si accomodi. Il dottore La riceverà tra poco.')">🔊</button></td><td><span class="ipa">/ˈprɛ.ɡo si akˈkɔ.mo.di il dotˈto.re la ri.tʃe.veˈra tra ˈpɔ.ko/</span><br><span class="pronuncia-guia">(PRÉ-go, si ak-KÓ-mo-di. Il dot-TÔ-re La ri-tche-ve-RÁ tra PÓ-co)</span></td><td>Por favor, acomode-se. O doutor irá recebê-lo em breve.</td></tr>
+    <tr><td>3. Buongiorno, sono Maria Rossi. La ringrazio per avermi convocata. <button class="audio-button" onclick="playAudio('Buongiorno, sono Maria Rossi. La ringrazio per avermi convocata.')">🔊</button></td><td><span class="ipa">/bwɔnˈdʒor.no ˈso.no maˈri.a ˈros.si la rinˈɡrat.tsjo per aˈver.mi kon.voˈka.ta/</span><br><span class="pronuncia-guia">(Buon-DJÓR-no, SÔ-no Ma-RÍ-a RÓS-si. La rin-GRÁ-tsio per a-VÉR-mi con-vo-CÁ-ta)</span></td><td>Bom dia, sou Maria Rossi. Agradeço por ter me convocado.</td></tr>
+    <tr><td>4. Piacere di conoscerLa. Si sieda, prego. <button class="audio-button" onclick="playAudio('Piacere di conoscerLa. Si sieda, prego.')">🔊</button></td><td><span class="ipa">/pjaˈtʃe.re di koˈnoʃ.ʃer.la si ˈsjɛ.da ˈprɛ.ɡo/</span><br><span class="pronuncia-guia">(Pia-TCHÊ-re di co-nô-SHER-la. Si SIÉ-da, PRÉ-go)</span></td><td>Prazer em conhecê-la. Sente-se, por favor.</td></tr>
+    <tr><td>5. Allora, mi parli un po' di Lei. <button class="audio-button" onclick="playAudio('Allora, mi parli un po\' di Lei.')">🔊</button></td><td><span class="ipa">/alˈlo.ra mi ˈpar.li um pɔ di ˈlɛi/</span><br><span class="pronuncia-guia">(Al-LÔ-ra, mi PÁR-li um pó di Léi)</span></td><td>Então, fale-me um pouco sobre você.</td></tr>
+    <tr><td>6. Ho lavorato per cinque anni come manager in un'azienda internazionale. <button class="audio-button" onclick="playAudio('Ho lavorato per cinque anni come manager in un\'azienda internazionale.')">🔊</button></td><td><span class="ipa">/ɔ la.voˈra.to per ˈtʃiŋ.kwe ˈan.ni ˈko.me ˈmɛ.ne.dʒer in u.nadˈdzjɛn.da in.ter.nat.tsjoˈna.le/</span><br><span class="pronuncia-guia">(Ó la-vo-RÁ-to per TCHÍN-que ÁN-ni CÔ-me mé-ne-djer in u-na-DZIÊN-da in-ter-na-tsio-NÁ-le)</span></td><td>Trabalhei por cinco anos como gerente em uma empresa internacional.</td></tr>
+    <tr><td>7. Perché ha deciso di cambiare lavoro? <button class="audio-button" onclick="playAudio('Perché ha deciso di cambiare lavoro?')">🔊</button></td><td><span class="ipa">/perˈke a deˈtʃi.zo di kamˈbja.re laˈvo.ro/</span><br><span class="pronuncia-guia">(Per-KÉ á de-TCHÍ-zo di cam-BIÁ-re la-VÔ-ro?)</span></td><td>Por que o senhor decidiu mudar de trabalho?</td></tr>
+    <tr><td>8. Cerco una nuova sfida e vorrei crescere professionalmente. <button class="audio-button" onclick="playAudio('Cerco una nuova sfida e vorrei crescere professionalmente.')">🔊</button></td><td><span class="ipa">/ˈtʃer.ko ˈu.na ˈnwɔ.va ˈsfi.da e vorˈrɛi ˈkreʃ.ʃe.re pro.fes.sjo.nalˈmen.te/</span><br><span class="pronuncia-guia">(TCHÉR-co Ú-na NUÔ-va SFÍ-da e vor-RÉI CRÊ-she-re pro-fes-sio-nal-MÊN-te)</span></td><td>Procuro um novo desafio e gostaria de crescer profissionalmente.</td></tr>
+    <tr><td>9. Quali sono i Suoi punti di forza? <button class="audio-button" onclick="playAudio('Quali sono i Suoi punti di forza?')">🔊</button></td><td><span class="ipa">/ˈkwa.li ˈso.no i ˈswɔ.i ˈpun.ti di ˈfɔr.tsa/</span><br><span class="pronuncia-guia">(QUÁ-li SÔ-no i suói PÚN-ti di FÓR-tsa?)</span></td><td>Quais são os Seus pontos fortes?</td></tr>
+    <tr><td>10. Sono una persona molto organizzata e affidabile. <button class="audio-button" onclick="playAudio('Sono una persona molto organizzata e affidabile.')">🔊</button></td><td><span class="ipa">/ˈso.no ˈu.na perˈso.na ˈmol.to or.ɡa.nidˈdza.ta e af.fiˈda.bi.le/</span><br><span class="pronuncia-guia">(SÔ-no Ú-na per-SÔ-na MÓL-to or-ga-ni-DZÁ-ta e af-fi-DÁ-bi-le)</span></td><td>Sou uma pessoa muito organizada e confiável.</td></tr>
+    <tr><td>11. E un Suo punto debole? <button class="audio-button" onclick="playAudio('E un Suo punto debole?')">🔊</button></td><td><span class="ipa">/e un ˈsu.o ˈpun.to ˈde.bo.le/</span><br><span class="pronuncia-guia">(E un SÚ-o PÚN-to DÉ-bo-le?)</span></td><td>E um Seu ponto fraco?</td></tr>
+    <tr><td>12. A volte sono un po' troppo perfezionista. <button class="audio-button" onclick="playAudio('A volte sono un po\' troppo perfezionista.')">🔊</button></td><td><span class="ipa">/a ˈvɔl.te ˈso.no um pɔ ˈtrɔp.po per.fet.tsjoˈni.sta/</span><br><span class="pronuncia-guia">(A VÓL-te SÔ-no um pó TRÓP-po per-fe-tsio-NÍS-ta)</span></td><td>Às vezes sou um pouco perfeccionista demais.</td></tr>
+    <tr><td>13. Perché vorrebbe lavorare per la nostra azienda? <button class="audio-button" onclick="playAudio('Perché vorrebbe lavorare per la nostra azienda?')">🔊</button></td><td><span class="ipa">/perˈke vorˈrɛb.be la.voˈra.re per la ˈnɔ.stra adˈdzjɛn.da/</span><br><span class="pronuncia-guia">(Per-KÉ vor-RÉB-be la-vo-RÁ-re per la NÓS-tra a-DZIÊN-da?)</span></td><td>Por que a senhora gostaria de trabalhar para a nossa empresa?</td></tr>
+    <tr><td>14. Ammiro molto i valori e i progetti della Vostra azienda. <button class="audio-button" onclick="playAudio('Ammiro molto i valori e i progetti della Vostra azienda.')">🔊</button></td><td><span class="ipa">/amˈmi.ro ˈmol.to i vaˈlo.ri e i proˈdʒɛt.ti ˈdel.la ˈvo.stra adˈdzjɛn.da/</span><br><span class="pronuncia-guia">(Am-MÍ-ro MÓL-to i va-LÔ-ri e i pro-DJÉT-ti DÉL-la VÓS-tra a-DZIÊN-da)</span></td><td>Admiro muito os valores e os projetos da Vossa empresa.</td></tr>
+    <tr><td>15. Quali sono le Sue competenze informatiche? <button class="audio-button" onclick="playAudio('Quali sono le Sue competenze informatiche?')">🔊</button></td><td><span class="ipa">/ˈkwa.li ˈso.no le ˈsu.e kom.peˈtɛn.tse in.forˈma.ti.ke/</span><br><span class="pronuncia-guia">(QUÁ-li SÔ-no le SÚ-e com-pe-TÊN-tse in-for-MÁ-ti-ke?)</span></td><td>Quais são as Suas competências em informática?</td></tr>
+    <tr><td>16. Ho un'ottima conoscenza del pacchetto Office. <button class="audio-button" onclick="playAudio('Ho un\'ottima conoscenza del pacchetto Office.')">🔊</button></td><td><span class="ipa">/ɔ uˈnɔt.ti.ma ko.noʃˈʃɛn.tsa del pakˈket.to ˈɔf.fis/</span><br><span class="pronuncia-guia">(Ó u-NÓT-ti-ma co-no-SHÊN-tsa del pak-KÉT-to ÓF-fis)</span></td><td>Tenho um ótimo conhecimento do pacote Office.</td></tr>
+    <tr><td>17. Parla altre lingue oltre al portoghese? <button class="audio-button" onclick="playAudio('Parla altre lingue oltre al portoghese?')">🔊</button></td><td><span class="ipa">/ˈpar.la ˈal.tre ˈliŋ.ɡwe ˈol.tre al por.toˈɡe.ze/</span><br><span class="pronuncia-guia">(PÁR-la ÁL-tre LÍN-gue ÓL-tre al por-to-GÊ-ze?)</span></td><td>A senhora fala outras línguas além do português?</td></tr>
+    <tr><td>18. Sì, parlo fluentemente l'inglese e ho un buon livello di italiano. <button class="audio-button" onclick="playAudio('Sì, parlo fluentemente l\'inglese e ho un buon livello di italiano.')">🔊</button></td><td><span class="ipa">/ˈsi ˈpar.lo flu.en.teˈmen.te linˈɡle.ze e ɔ um bwɔn liˈvɛl.lo di i.taˈlja.no/</span><br><span class="pronuncia-guia">(Sì, PÁR-lo flu-en-te-MÊN-te lin-GLÊ-ze e ó um buón li-VÉL-lo di i-ta-LIÁ-no)</span></td><td>Sim, falo fluentemente inglês e tenho um bom nível de italiano.</td></tr>
+    <tr><td>19. Ha delle domande per me? <button class="audio-button" onclick="playAudio('Ha delle domande per me?')">🔊</button></td><td><span class="ipa">/a ˈdel.le doˈman.de per me/</span><br><span class="pronuncia-guia">(Á DÉL-le do-MÁN-de per mé?)</span></td><td>A senhora tem perguntas para mim?</td></tr>
+    <tr><td>20. Sì, vorrei sapere quali sono le possibilità di crescita nell'azienda. <button class="audio-button" onclick="playAudio('Sì, vorrei sapere quali sono le possibilità di crescita nell\'azienda.')">🔊</button></td><td><span class="ipa">/ˈsi vorˈrɛi saˈpe.re ˈkwa.li ˈso.no le pos.si.bi.liˈta di ˈkreʃ.ʃi.ta nel.ladˈdzjɛn.da/</span><br><span class="pronuncia-guia">(Sì, vor-RÉI sa-PÊ-re QUÁ-li SÔ-no le pos-si-bi-li-TÁ di CRÊ-shi-ta nel-la-DZIÊN-da)</span></td><td>Sim, gostaria de saber quais são as possibilidades de crescimento na empresa.</td></tr>
+    <tr><td>21. La nostra è un'azienda che investe molto sui propri dipendenti. <button class="audio-button" onclick="playAudio('La nostra è un\'azienda che investe molto sui propri dipendenti.')">🔊</button></td><td><span class="ipa">/la ˈnɔ.stra ɛ u.nadˈdzjɛn.da ke inˈvɛ.ste ˈmol.to sui ˈprɔ.pri di.penˈdɛn.ti/</span><br><span class="pronuncia-guia">(La NÓS-tra é u-na-DZIÊN-da ke in-VÉS-te MÓL-to sui PRÓ-pri di-pen-DÊN-ti)</span></td><td>A nossa é uma empresa que investe muito nos seus próprios funcionários.</td></tr>
+    <tr><td>22. Ha esperienza nella gestione di un team? <button class="audio-button" onclick="playAudio('Ha esperienza nella gestione di un team?')">🔊</button></td><td><span class="ipa">/a e.speˈrjɛn.tsa ˈnel.la dʒeˈstjo.ne di un tim/</span><br><span class="pronuncia-guia">(Á es-pe-RIÊN-tsa NÉL-la djes-TIÔ-ne di un tim?)</span></td><td>O senhor tem experiência em gestão de equipes?</td></tr>
+    <tr><td>23. Sì, nel mio ultimo lavoro ho gestito un team di dieci persone. <button class="audio-button" onclick="playAudio('Sì, nel mio ultimo lavoro ho gestito un team di dieci persone.')">🔊</button></td><td><span class="ipa">/ˈsi nel ˈmi.o ˈul.ti.mo laˈvo.ro ɔ dʒeˈsti.to un tim di ˈdjɛ.tʃi perˈso.ne/</span><br><span class="pronuncia-guia">(Sì, nel MÍ-o ÚL-ti-mo la-VÔ-ro ó djes-TÍ-to un tim di DIÉ-tchi per-SÔ-ne)</span></td><td>Sim, no meu último trabalho eu gerenciei uma equipe de dez pessoas.</td></tr>
+    <tr><td>24. Quali sono i Suoi obiettivi professionali? <button class="audio-button" onclick="playAudio('Quali sono i Suoi obiettivi professionali?')">🔊</button></td><td><span class="ipa">/ˈkwa.li ˈso.no i ˈswɔ.i o.bjetˈti.vi pro.fes.sjoˈna.li/</span><br><span class="pronuncia-guia">(QUÁ-li SÔ-no i suói o-biet-TÍ-vi pro-fes-sio-NÁ-li?)</span></td><td>Quais são os Seus objetivos profissionais?</td></tr>
+    <tr><td>25. Vorrei assumere maggiori responsabilità. <button class="audio-button" onclick="playAudio('Vorrei assumere maggiori responsabilità.')">🔊</button></td><td><span class="ipa">/vorˈrɛi asˈsu.me.re madˈdʒo.ri re.spon.sa.bi.liˈta/</span><br><span class="pronuncia-guia">(Vor-RÉI as-SÚ-me-re ma-DJÔ-ri res-pon-sa-bi-li-TÁ)</span></td><td>Gostaria de assumir maiores responsabilidades.</td></tr>
+    <tr><td>26. È disponibile a viaggiare per lavoro? <button class="audio-button" onclick="playAudio('È disponibile a viaggiare per lavoro?')">🔊</button></td><td><span class="ipa">/ɛ di.spoˈni.bi.le a vjadˈdʒa.re per laˈvo.ro/</span><br><span class="pronuncia-guia">(É dis-po-NÍ-bi-le a via-DJÁ-re per la-VÔ-ro?)</span></td><td>A senhora está disponível para viajar a trabalho?</td></tr>
+    <tr><td>27. Sì, sono assolutamente disponibile. <button class="audio-button" onclick="playAudio('Sì, sono assolutamente disponibile.')">🔊</button></td><td><span class="ipa">/ˈsi ˈso.no as.so.lu.taˈmen.te di.spoˈni.bi.le/</span><br><span class="pronuncia-guia">(Sì, SÔ-no as-so-lu-ta-MÊN-te dis-po-NÍ-bi-le)</span></td><td>Sim, estou absolutamente disponível.</td></tr>
+    <tr><td>28. Le faremo sapere la nostra decisione. <button class="audio-button" onclick="playAudio('Le faremo sapere la nostra decisione.')">🔊</button></td><td><span class="ipa">/le faˈre.mo saˈpe.re la ˈnɔ.stra de.tʃiˈzjo.ne/</span><br><span class="pronuncia-guia">(Le fa-RÊ-mo sa-PÊ-re la NÓS-tra de-tchi-ZIÔ-ne)</span></td><td>Nós a informaremos sobre nossa decisão.</td></tr>
+    <tr><td>29. La ringrazio per il Suo tempo. <button class="audio-button" onclick="playAudio('La ringrazio per il Suo tempo.')">🔊</button></td><td><span class="ipa">/la rinˈɡrat.tsjo per il ˈsu.o ˈtɛm.po/</span><br><span class="pronuncia-guia">(La rin-GRÁ-tsio per il SÚ-o TÊM-po)</span></td><td>Agradeço-lhe pelo Seu tempo.</td></tr>
+    <tr><td>30. ArrivederLa e buona giornata. <button class="audio-button" onclick="playAudio('ArrivederLa e buona giornata.')">🔊</button></td><td><span class="ipa">/ar.ri.veˈdɛr.la e ˈbwɔ.na dʒorˈna.ta/</span><br><span class="pronuncia-guia">(Ar-ri-ve-DÉR-la e BUÔ-na djor-NÁ-ta)</span></td><td>Até logo e tenha um bom dia.</td></tr>
+    <tr><td>31. Potrebbe descrivere una Sua giornata lavorativa tipica? <button class="audio-button" onclick="playAudio('Potrebbe descrivere una Sua giornata lavorativa tipica?')">🔊</button></td><td><span class="ipa">/poˈtrɛb.be deˈskri.ve.re ˈu.na ˈsu.a dʒorˈna.ta la.vo.raˈti.va ˈti.pi.ka/</span><br><span class="pronuncia-guia">(Po-TRÉB-be des-CRÍ-ve-re Ú-na SÚ-a djor-NÁ-ta la-vo-ra-TÍ-va TÍ-pi-ca?)</span></td><td>O senhor poderia descrever um Seu dia de trabalho típico?</td></tr>
+    <tr><td>32. Come gestisce lo stress sul lavoro? <button class="audio-button" onclick="playAudio('Come gestisce lo stress sul lavoro?')">🔊</button></td><td><span class="ipa">/ˈko.me dʒeˈsti.ʃe lo strɛs sul laˈvo.ro/</span><br><span class="pronuncia-guia">(CÔ-me djes-TÍ-she lo stréss sul la-VÔ-ro?)</span></td><td>Como a senhora lida com o estresse no trabalho?</td></tr>
+    <tr><td>33. Sono una persona calma e cerco sempre una soluzione pratica. <button class="audio-button" onclick="playAudio('Sono una persona calma e cerco sempre una soluzione pratica.')">🔊</button></td><td><span class="ipa">/ˈso.no ˈu.na perˈso.na ˈkal.ma e ˈtʃer.ko ˈsɛm.pre ˈu.na so.lutˈtsjo.ne ˈpra.ti.ka/</span><br><span class="pronuncia-guia">(SÔ-no Ú-na per-SÔ-na CÁL-ma e TCHÉR-co SÊM-pre Ú-na so-lu-TSIÔ-ne PRÁ-ti-ca)</span></td><td>Sou uma pessoa calma e procuro sempre uma solução prática.</td></tr>
+    <tr><td>34. Perché dovremmo assumerLa? <button class="audio-button" onclick="playAudio('Perché dovremmo assumerLa?')">🔊</button></td><td><span class="ipa">/perˈke doˈvrɛm.mo asˈsu.mer.la/</span><br><span class="pronuncia-guia">(Per-KÉ do-VRÊM-mo as-SÚ-mer-la?)</span></td><td>Por que deveríamos contratá-la?</td></tr>
+    <tr><td>35. Perché la mia esperienza corrisponde ai requisiti della posizione. <button class="audio-button" onclick="playAudio('Perché la mia esperienza corrisponde ai requisiti della posizione.')">🔊</button></td><td><span class="ipa">/perˈke la ˈmi.a e.speˈrjɛn.tsa kor.riˈspon.de ai re.kwiˈzi.ti ˈdel.la po.zitˈtsjo.ne/</span><br><span class="pronuncia-guia">(Per-KÉ la MÍ-a es-pe-RIÊN-tsa cor-ris-PÔN-de ái re-qui-ZÍ-ti DÉL-la po-zi-TSIÔ-ne)</span></td><td>Porque minha experiência corresponde aos requisitos da vaga.</td></tr>
+    <tr><td>36. Quali sono le Sue aspettative di stipendio? <button class="audio-button" onclick="playAudio('Quali sono le Sue aspettative di stipendio?')">🔊</button></td><td><span class="ipa">/ˈkwa.li ˈso.no le ˈsu.e a.spet.taˈti.ve di stiˈpɛn.djo/</span><br><span class="pronuncia-guia">(QUÁ-li SÔ-no le SÚ-e as-pet-ta-TÍ-ve di sti-PÊN-dio?)</span></td><td>Quais são as Suas expectativas de salário?</td></tr>
+    <tr><td>37. Sarei interessato a discutere una retribuzione competitiva. <button class="audio-button" onclick="playAudio('Sarei interessato a discutere una retribuzione competitiva.')">🔊</button></td><td><span class="ipa">/saˈrɛi in.te.resˈsa.to a diˈsku.te.re ˈu.na re.tri.butˈtsjo.ne kom.pe.tiˈti.va/</span><br><span class="pronuncia-guia">(Sa-RÉI in-te-res-SÁ-to a dis-CÚ-te-re Ú-na re-tri-bu-TSIÔ-ne com-pe-ti-TÍ-va)</span></td><td>Eu estaria interessado em discutir uma remuneração competitiva.</td></tr>
+    <tr><td>38. Lavora bene in squadra? <button class="audio-button" onclick="playAudio('Lavora bene in squadra?')">🔊</button></td><td><span class="ipa">/laˈvo.ra ˈbɛ.ne in ˈskwa.dra/</span><br><span class="pronuncia-guia">(La-VÔ-ra BÉ-ne in SKUÁ-dra?)</span></td><td>O senhor trabalha bem em equipe?</td></tr>
+    <tr><td>39. Sì, mi piace molto collaborare con i colleghi. <button class="audio-button" onclick="playAudio('Sì, mi piace molto collaborare con i colleghi.')">🔊</button></td><td><span class="ipa">/ˈsi mi ˈpja.tʃe ˈmol.to kol.la.boˈra.re kon i kolˈlɛ.ɡi/</span><br><span class="pronuncia-guia">(Sì, mi PIÁ-tche MÓL-to col-la-bo-RÁ-re con i col-LÉ-gui)</span></td><td>Sim, gosto muito de colaborar com os colegas.</td></tr>
+    <tr><td>40. Ottimo. Grazie per essere venuto. <button class="audio-button" onclick="playAudio('Ottimo. Grazie per essere venuto.')">🔊</button></td><td><span class="ipa">/ˈɔt.ti.mo ˈɡrat.tsje per ˈɛs.se.re veˈnu.to/</span><br><span class="pronuncia-guia">(ÓT-ti-mo. GRÁ-tsie per ÉS-se-re ve-NÚ-to)</span></td><td>Ótimo. Obrigado por ter vindo.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Curriculum Vitae in Formato Europeo</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Quando si cerca lavoro in Italia e in Europa, è molto comune usare il "Curriculum Vitae in formato europeo", conosciuto anche come Europass. Questo modello standardizzato è stato creato per rendere le competenze e le qualifiche dei candidati chiare e facilmente comprensibili in tutti i paesi dell'Unione Europea. Il formato è molto strutturato. Richiede di inserire le informazioni personali, l'esperienza lavorativa in ordine cronologico inverso (dalla più recente alla più vecchia), l'istruzione e la formazione. Una sezione molto importante è quella dedicata alle competenze linguistiche, valutate secondo il Quadro Comune Europeo di Riferimento (A1, A2, B1, B2, C1, C2). Si devono anche descrivere le competenze digitali e quelle organizzative. Molte aziende lo richiedono specificamente, quindi se Lei cerca lavoro in Italia, Le consiglio di preparare il Suo CV usando questo formato.
+</p>
+<p><strong>Pergunta:</strong> Qual é a principal vantagem do Curriculum Vitae em formato europeu?</p>
+<ol type="A">
+  <li>È più corto e veloce da scrivere rispetto a un CV normale.</li>
+  <li>È l'unico formato che permette di includere una fotografia.</li>
+  <li>È un modello standardizzato che rende le competenze facilmente comprensibili in tutta l'Unione Europea.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Transforme a pergunta em formal (Lei): "Come stai?"</li>
+    <li>Transforme a frase em formal (Lei): "Voglio parlarti del mio progetto." -> _________ parlarLe del mio progetto.</li>
+    <li>Escolha a forma correta para um contexto formal: "(Dimmi / Mi dica) la verità."</li>
+    <li>Traduza para o italiano (formal): "O senhor poderia me ajudar, por favor?"</li>
+    <li>Transforme a frase em formal (Lei): "Se hai bisogno, chiamami." -> Se ha bisogno, _________.</li>
+    <li>Escolha a forma correta: "Signora, (il tuo / il Suo) curriculum è molto interessante."</li>
+    <li>Traduza para o italiano (formal): "Espero que a senhora esteja bem."</li>
+    <li>Transforme a pergunta em formal (Lei): "Cosa ne pensi?" -> Cosa ne _________?</li>
+    <li>Escolha a forma correta para um pedido educado: "(Voglio / Vorrei) un appuntamento, per favore."</li>
+    <li>Traduza para o italiano (formal): "Não se preocupe, senhor."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: As Consoantes Duplas em Palavras Profissionais</h4>
+  <p>Muitas palavras do vocabulário profissional em italiano contêm consoantes duplas. Pronunciá-las corretamente é um sinal de atenção e fluência.</p>
+  <p>Lembre-se da regra: segure o som da consoante dupla por um instante a mais, encurtando a vogal anterior.</p>
+  <ul>
+    <li>Profe<strong>ss</strong>ione (pro-fes-SIÔ-ne) - o som de "ss" é longo e surdo (como em "pássaro").</li>
+    <li>A<strong>z</strong>ienda (a-DZIÊN-da) - o som de "zz" é forte e sonoro.</li>
+    <li>O<strong>bb</strong>iettivo (o-biet-TÍ-vo) - os lábios se fecham com mais força para o "bb".</li>
+    <li>Co<strong>ll</strong>oquio (col-LÓ-quio) - a língua segura a posição do "l" por mais tempo.</li>
+  </ul>
+   <p>Uma pronúncia precisa destas palavras em uma entrevista de emprego causa uma ótima impressão.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Posto Fisso</h4>
+  <p>Na cultura italiana, especialmente para as gerações mais velhas, existe um verdadeiro mito: <strong>"il posto fisso"</strong> (o emprego fixo). Refere-se a um contrato de trabalho por tempo indeterminado, geralmente no setor público ou em uma grande empresa, que garante estabilidade e segurança para toda a vida. Conseguir "il posto fisso" era o objetivo máximo de muitos jovens e o sonho de todos os pais. Embora o mercado de trabalho moderno seja muito mais flexível e precário, a ideia do "posto fisso" ainda permanece no imaginário coletivo como um símbolo de sucesso e tranquilidade. Entender este conceito ajuda a compreender a grande importância que a cultura italiana dá à estabilidade profissional e econômica.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>Em contextos profissionais, é obrigatório usar a <strong>linguagem formal</strong>.</li>
+  <li>Isso significa usar o pronome de cortesia <strong>Lei</strong>, com verbos na 3ª pessoa do singular.</li>
+  <li>Os pronomes e possessivos também devem estar na forma formal: <strong>Le, La, Suo/Sua</strong>.</li>
+  <li>O uso do <strong>Condizionale</strong> (<em>vorrei, potrebbe, sarebbe</em>) é essencial para fazer pedidos e soar mais educado.</li>
+  <li>Aprender o <strong>vocabulário profissional</strong> correto é fundamental para o sucesso de uma entrevista.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Você precisa enviar um e-mail curto para uma empresa para se candidatar a uma vaga. Escreva 3 frases usando a linguagem formal. Na primeira, apresente-se. Na segunda, diga por que você está escrevendo. Na terceira, faça um pedido educado. Exemplo: <em>"Spettabile azienda, mi chiamo Mario Rossi. Vi scrivo in riferimento alla posizione aperta. Vorrei ricevere maggiori informazioni."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (È un modello standardizzato che rende le competenze facilmente comprensibili in tutta l'Unione Europea.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Come sta?</li>
+    <li>Vorrei</li>
+    <li>Mi dica</li>
+    <li>Lei potrebbe aiutarmi, per favore?</li>
+    <li>mi chiami.</li>
+    <li>il Suo</li>
+    <li>Spero che Lei stia bene.</li>
+    <li>pensa</li>
+    <li>Vorrei</li>
+    <li>Non si preoccupi, signore.</li>
+  </ol>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
